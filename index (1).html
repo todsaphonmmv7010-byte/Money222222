@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>เงินห้อง ของห้อง2 🐷🔄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --card-white: #FFFFFF;
+    --ink: #24303C;
+    --muted: #667585;
+    --border: #DCE6F0;
+    --mint: #16A37B;
+    --mint-dark: #0E7A5B;
+    --mint-soft: #D6F5EA;
+    --pink: #EC4899;
+    --amber-soft: #FEF3C7;
+    --rose: #E11D48;
+    --rose-soft: #FFE4E6;
+    --sky: #0284C7;
+    --sky-soft: #E0F2FE;
+    --violet: #7C3AED;
+    --violet-soft: #EDE9FE;
+    --shadow-sm: 0 3px 0 rgba(36, 48, 60, 0.08);
+    --shadow-md: 0 6px 0 rgba(36, 48, 60, 0.10), 0 12px 24px rgba(36, 48, 60, 0.06);
+    --radius-lg: 22px;
+    --radius-md: 15px;
+    --radius-sm: 11px;
+  }
+
+  * {
+    box-sizing: border-box;
+    font-family: 'Prompt', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 10% 10%, #FFE8F1 0%, transparent 32%),
+      radial-gradient(circle at 90% 12%, #DCFCE7 0%, transparent 34%),
+      radial-gradient(circle at 82% 88%, #E0F2FE 0%, transparent 36%),
+      linear-gradient(180deg, #FFFDF9 0%, #F7FBFF 100%);
+    padding-bottom: 56px;
+  }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 18px 16px 0;
+  }
+
+  .topbar {
+    background: var(--card-white);
+    border: 2.5px solid var(--ink);
+    border-radius: var(--radius-lg);
+    padding: 14px 18px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .pig-badge {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #FFD6E7, #FF9EC7);
+    border: 2.5px solid var(--ink);
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+  }
+
+  .brand-title {
+    margin: 0;
+    font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.2;
+  }
+
+  .status-row {
+    margin-top: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .cycle-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--amber-soft);
+    color: #92400E;
+    border: 1.5px solid #FCD34D;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--mint-soft);
+    color: var(--mint-dark);
+    border: 1.5px solid #6EE7B7;
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10B981;
+  }
+
+  .user-chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .role-chip {
+    background: var(--mint-soft);
+    color: var(--mint-dark);
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-sm);
+  }
+
+  button {
+    font-family: 'Prompt', sans-serif;
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-sm);
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--card-white);
+    color: var(--ink);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.1s ease, background 0.15s ease, box-shadow 0.1s ease;
+  }
+
+  button:hover {
+    transform: translateY(-1px);
+  }
+
+  button:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 rgba(36, 48, 60, 0.12);
+  }
+
+  .btn-primary { background: var(--mint); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--mint-dark); }
+  .btn-pink { background: var(--pink); color: #FFFFFF; }
+  .btn-sky { background: var(--sky); color: #FFFFFF; }
+  .btn-amber { background: #F59E0B; color: #FFFFFF; }
+  .btn-rose { background: var(--rose); color: #FFFFFF; }
+  .btn-violet { background: var(--violet); color: #FFFFFF; }
+  .btn-soft { background: #F4F7FA; color: var(--ink); }
+  .btn-sm { padding: 5px 10px; font-size: 0.8rem; border-radius: 9px; }
+  .btn-xs { padding: 4px 8px; font-size: 0.76rem; border-radius: 8px; }
+
+  .card {
+    background: var(--card-white);
+    border: 2.5px solid var(--ink);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 18px;
+  }
+
+  .card-title {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .login-wrap {
+    max-width: 540px;
+    margin: 24px auto 0;
+  }
+
+  .login-hero {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .login-mascot {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 10px;
+    border-radius: 24px;
+    background: linear-gradient(145deg, #FFE4EF, #E0F2FE);
+    border: 2.5px solid var(--ink);
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .role-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .role-tab {
+    padding: 10px 8px;
+    text-align: center;
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    background: #F8FAFC;
+  }
+
+  .role-tab.active {
+    background: var(--mint);
+    color: #FFFFFF;
+  }
+
+  .form-group {
+    margin-bottom: 12px;
+  }
+
+  label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--ink);
+  }
+
+  input, select, textarea {
+    width: 100%;
+    font-family: 'Prompt', sans-serif;
+    font-size: 0.94rem;
+    padding: 10px 12px;
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-sm);
+    background: #FFFFFF;
+    color: var(--ink);
+    outline: none;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--mint);
+    box-shadow: 0 0 0 3px rgba(22, 163, 123, 0.18);
+  }
+
+  .alert-error {
+    background: var(--rose-soft);
+    color: #9F1239;
+    border: 2px solid var(--rose);
+    border-radius: var(--radius-sm);
+    padding: 9px 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: none;
+  }
+
+  .alert-error.show {
+    display: block;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .stat-box {
+    background: var(--card-white);
+    border: 2.5px solid var(--ink);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stat-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .stat-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .stat-sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .nav-tab { background: #FFFFFF; color: var(--ink); }
+  .nav-tab.active { background: var(--ink); color: #FFFFFF; }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+
+  .toolbar-left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    flex: 1;
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-md);
+    background: #FFFFFF;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 860px;
+  }
+
+  th, td {
+    padding: 10px 10px;
+    border-bottom: 1.5px solid #E5EDF5;
+    text-align: left;
+    vertical-align: middle;
+    font-size: 0.86rem;
+  }
+
+  th {
+    background: #F1F7FD;
+    font-weight: 700;
+    color: var(--ink);
+    border-bottom: 2px solid var(--ink);
+    white-space: nowrap;
+  }
+
+  tr:nth-child(even) td { background: #FCFDFE; }
+
+  .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .center { text-align: center; }
+
+  .quick-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .pill-status {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border: 1.5px solid var(--ink);
+    white-space: nowrap;
+  }
+
+  .pill-paid { background: var(--mint-soft); color: var(--mint-dark); }
+  .pill-due { background: var(--rose-soft); color: #9F1239; }
+  .pill-extra { background: var(--amber-soft); color: #92400E; }
+
+  .note-chip {
+    display: inline-block;
+    background: var(--violet-soft);
+    color: #5B21B6;
+    border: 1px solid #C4B5FD;
+    border-radius: 8px;
+    padding: 2px 7px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin: 2px 2px 0 0;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px;
+  }
+
+  .progress-track {
+    height: 16px;
+    background: #EDF2F7;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 10px 0;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #34D399, #10B981);
+    transition: width 0.25s ease;
+  }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(24, 34, 46, 0.48);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 999;
+  }
+
+  .modal-backdrop.show { display: flex; }
+
+  .modal-box {
+    width: 100%;
+    max-width: 480px;
+    background: #FFFFFF;
+    border: 2.5px solid var(--ink);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    background: var(--ink);
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    border-radius: var(--radius-md);
+    padding: 10px 16px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
+    z-index: 1000;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .hidden { display: none !important; }
+
+  @media (max-width: 600px) {
+    .role-tabs { grid-template-columns: 1fr; }
+    .card { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="pig-badge" aria-label="หมู">🐷</div>
+        <div>
+          <h1 class="brand-title">
+            <span>เงินห้อง ของห้อง2</span>
+            <span class="spin-icon" aria-label="หมุน">🔄</span>
+          </h1>
+          <div class="status-row">
+            <div class="cycle-pill" id="headerCycleBadge">
+              <span>📅</span>
+              <span id="headerCycleText">งวดปัจจุบัน: ยังไม่ได้ระบุวันที่และยอดงวด</span>
+            </div>
+            <div class="live-pill" id="liveSyncPill">
+              <span class="live-dot"></span>
+              <span id="liveSyncText">อัปเดตเรียลไทม์อัตโนมัติ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="user-chip-group" id="headerSessionArea"></div>
+    </header>
+
+    <section id="loginView" class="login-wrap">
+      <div class="card">
+        <div class="login-hero">
+          <div class="login-mascot">🐷</div>
+          <h2 style="margin:0 0 4px; font-size:1.35rem;">เข้าสู่ระบบ เงินห้อง ของห้อง2</h2>
+          <p style="margin:0; color:var(--muted); font-size:0.9rem;">เลือกประเภทผู้ใช้งานเพื่อเข้าสู่ระบบ</p>
+        </div>
+
+        <div class="role-tabs">
+          <button type="button" class="role-tab active" data-role-tab="student">🎒 นักเรียน</button>
+          <button type="button" class="role-tab" data-role-tab="staff">🛡️ ผู้ช่วยคุมระบบ</button>
+          <button type="button" class="role-tab" data-role-tab="admin">👑 แอดมิน</button>
+        </div>
+
+        <div id="loginError" class="alert-error"></div>
+
+        <form id="studentLoginForm">
+          <div class="form-group">
+            <label for="stuNumberInput">เลขที่นักเรียน</label>
+            <input type="number" id="stuNumberInput" min="0" step="1" placeholder="กรอกเลขที่ เช่น 1" required />
+          </div>
+          <div class="form-group">
+            <label for="stuCodeInput">รหัสนักเรียน</label>
+            <input type="text" id="stuCodeInput" placeholder="กรอกรหัสนักเรียน เช่น 7000" required />
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%; padding:11px;">
+            เข้าสู่ระบบดูยอดของตนเอง
+          </button>
+        </form>
+
+        <form id="staffLoginForm" class="hidden">
+          <div class="form-group">
+            <label for="staffUserInput">ชื่อผู้ใช้ผู้ช่วยคุมระบบ</label>
+            <input type="text" id="staffUserInput" placeholder="กรอกชื่อผู้ใช้" required />
+          </div>
+          <div class="form-group">
+            <label for="staffPassInput">รหัสผ่านผู้ช่วยคุมระบบ</label>
+            <input type="password" id="staffPassInput" placeholder="กรอกรหัสผ่าน" required />
+          </div>
+          <button type="submit" class="btn-sky" style="width:100%; padding:11px;">
+            เข้าสู่ระบบผู้ช่วยคุมระบบ
+          </button>
+        </form>
+
+        <form id="adminLoginForm" class="hidden">
+          <div class="form-group">
+            <label for="adminUserInput">ชื่อผู้ใช้แอดมิน</label>
+            <input type="text" id="adminUserInput" placeholder="กรอกชื่อผู้ใช้แอดมิน" required />
+          </div>
+          <div class="form-group">
+            <label for="adminPassInput">รหัสผ่านแอดมิน</label>
+            <input type="password" id="adminPassInput" placeholder="กรอกรหัสผ่านแอดมิน" required />
+          </div>
+          <button type="submit" class="btn-pink" style="width:100%; padding:11px;">
+            เข้าสู่ระบบแอดมิน
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="studentView" class="hidden">
+      <div class="card" style="background: linear-gradient(135deg, #FFF8FB 0%, #F2FCF8 100%);">
+        <div class="card-title">
+          <div>
+            <div style="font-size:1.25rem; font-weight:700;" id="stuProfileName">-</div>
+            <div style="font-size:0.88rem; color:var(--muted);" id="stuProfileMeta">-</div>
+          </div>
+          <span class="pill-status" id="stuStatusBadge">-</span>
+        </div>
+
+        <div class="stats-grid" style="margin-bottom:10px;">
+          <div class="stat-box">
+            <div class="stat-label">ยอดเงินห้องที่ต้องจ่ายทั้งหมด</div>
+            <div class="stat-value" id="stuTargetAmount">0 บาท</div>
+            <div class="stat-sub" id="stuCycleDetail">งวดปัจจุบัน</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">ยอดเงินห้องที่จ่ายไปแล้ว</div>
+            <div class="stat-value" style="color:var(--mint-dark);" id="stuPaidAmount">0 บาท</div>
+            <div class="stat-sub" id="stuProgressText">ความคืบหน้า 0%</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">ยอดค้างชำระเงินห้อง</div>
+            <div class="stat-value" style="color:var(--rose);" id="stuDueAmount">0 บาท</div>
+            <div class="stat-sub" id="stuCarryInfo">รวมยอดทบ *2 (ถ้ามี)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">ยอดเก็บเพิ่มเติมของฉัน</div>
+            <div class="stat-value" style="color:var(--violet);" id="stuExtraAmount">0 บาท</div>
+            <div class="stat-sub" id="stuExtraNotesText">ไม่มีรายการเก็บเพิ่ม</div>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="stuProgressBar" style="width:0%;"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">🧾 ประวัติการทำรายการของฉัน</h3>
+          <div id="stuHistoryList" style="font-size:0.88rem;"></div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">📒 บัญชีรายรับ - รายจ่ายของห้อง</h3>
+          <div id="stuLedgerSummary" class="stats-grid" style="grid-template-columns:repeat(3,1fr); margin-bottom:12px;"></div>
+          <div id="stuLedgerList" style="font-size:0.88rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="managerView" class="hidden">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">ยอดเงินห้องรวมทั้งหมด (จ่ายแล้ว)</div>
+          <div class="stat-value" style="color:var(--mint-dark);" id="sumRoomCollected">0 บาท</div>
+          <div class="stat-sub" id="sumRoomTargetAll">เป้าหมายรวมทั้งห้อง 0 บาท</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">ยอดค้างชำระรวมทั้งหมด</div>
+          <div class="stat-value" style="color:var(--rose);" id="sumRoomDueAll">0 บาท</div>
+          <div class="stat-sub" id="sumUnpaidCount">ค้างชำระ 0 คน</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">ยอดเก็บเพิ่มเติมรวมทั้งหมด</div>
+          <div class="stat-value" style="color:var(--violet);" id="sumExtraAll">0 บาท</div>
+          <div class="stat-sub">แยกตามหมายเหตุเฉพาะบุคคล</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">รายรับ - รายจ่าย (แยกส่วน)</div>
+          <div class="stat-value" style="color:var(--sky);" id="sumLedgerNet">0 บาท</div>
+          <div class="stat-sub" id="sumLedgerDetail">รับ 0 | จ่าย 0</div>
+        </div>
+      </div>
+
+      <div class="card" style="background:#FFFDF7;">
+        <div class="card-title">
+          <span>🗓️ ตั้งค่างวดเงินห้องประจำสัปดาห์</span>
+          <span id="cycleStatusPill" class="pill-status pill-extra">ยังไม่ตั้งงวด</span>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; align-items:end;">
+          <div>
+            <label for="cycleRangeInput">ช่วงวันที่ (เช่น 1-5 ธันวาคม 2569)</label>
+            <input type="text" id="cycleRangeInput" placeholder="เช่น 1-5 ธันวาคม 2569" />
+          </div>
+          <div>
+            <label for="cycleAmountInput">ยอดที่ต้องจ่ายในงวดนี้ (บาท)</label>
+            <input type="number" id="cycleAmountInput" min="0" step="1" placeholder="เช่น 50" />
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn-primary" id="saveCycleBtn">💾 บันทึกงวด</button>
+            <button type="button" class="btn-soft" id="newRoundCarryBtn" title="ทบยอดค้างชำระของคนที่ยังไม่จ่ายเข้ายอดค้างสะสม">🔁 ทบยอดงวดใหม่</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-tabs">
+        <button type="button" class="nav-tab active" data-main-tab="members">💰 จัดการเงินห้องรายบุคคล</button>
+        <button type="button" class="nav-tab" data-main-tab="ledger">📒 รายรับ - รายจ่าย (แยกส่วน)</button>
+        <button type="button" class="nav-tab" data-main-tab="logs">📜 ประวัติการทำรายการ</button>
+        <button type="button" class="nav-tab hidden" id="adminTabBtn" data-main-tab="admin">⚙️ ตั้งค่าแอดมิน & รายชื่อ</button>
+      </div>
+
+      <div id="tab-members" class="card">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <input type="text" id="searchMemberInput" placeholder="ค้นหาเลขที่ รหัส ชื่อ หรือชื่อเล่น..." style="max-width:260px;" />
+            <select id="filterMemberSelect" style="max-width:200px;">
+              <option value="all">ทั้งหมด</option>
+              <option value="unpaid">เฉพาะคนค้างชำระ</option>
+              <option value="paid">จ่ายครบ/เกินเป้าแล้ว</option>
+              <option value="extra">มีรายการเก็บเพิ่มเติม</option>
+            </select>
+          </div>
+          <div style="font-size:0.84rem; color:var(--muted); font-weight:600;" id="memberCountLabel"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="center">เลขที่</th>
+                <th>รหัส</th>
+                <th>ชื่อ - นามสกุล</th>
+                <th>ชื่อเล่น</th>
+                <th class="num">ต้องจ่าย</th>
+                <th class="num">จ่ายแล้ว</th>
+                <th class="num">ค้างชำระ</th>
+                <th class="num">เก็บเพิ่ม</th>
+                <th>ปุ่มจ่ายเงินด่วน & ปรับยอด</th>
+                <th class="center">ทบยอด & เก็บเพิ่ม</th>
+              </tr>
+            </thead>
+            <tbody id="membersTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-ledger" class="card hidden">
+        <h3 class="card-title">📒 แถบรายรับ - รายจ่าย (แยกจากตัวเงินห้อง)</h3>
+        <div class="stats-grid" style="margin-bottom:14px;">
+          <div class="stat-box">
+            <div class="stat-label">รายรับอื่นรวม</div>
+            <div class="stat-value" style="color:var(--mint-dark);" id="ledgerTotalIncome">0 บาท</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">รายจ่ายรวม</div>
+            <div class="stat-value" style="color:var(--rose);" id="ledgerTotalExpense">0 บาท</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">ยอดสุทธิรายรับ - รายจ่าย</div>
+            <div class="stat-value" style="color:var(--sky);" id="ledgerBalance">0 บาท</div>
+          </div>
+        </div>
+
+        <form id="ledgerForm" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; align-items:end; margin-bottom:16px;">
+          <div>
+            <label for="ledgerType">ประเภท</label>
+            <select id="ledgerType">
+              <option value="income">รายรับ (+)</option>
+              <option value="expense">รายจ่าย (-)</option>
+            </select>
+          </div>
+          <div style="grid-column: span 2; min-width:200px;">
+            <label for="ledgerTitle">รายการ / รายละเอียด</label>
+            <input type="text" id="ledgerTitle" placeholder="เช่น ค่าถ่ายเอกสาร ค่าเลี้ยงขนม..." required />
+          </div>
+          <div>
+            <label for="ledgerAmount">จำนวนเงิน (บาท)</label>
+            <input type="number" id="ledgerAmount" min="0.01" step="any" placeholder="0" required />
+          </div>
+          <div>
+            <button type="submit" class="btn-primary" style="width:100%;">➕ บันทึกรายการ</button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table style="min-width:600px;">
+            <thead>
+              <tr>
+                <th>วันที่ / เวลา</th>
+                <th>ประเภท</th>
+                <th>รายการ</th>
+                <th class="num">จำนวนเงิน</th>
+                <th>ผู้บันทึก</th>
+                <th class="center">จัดการ</th>
+              </tr>
+            </thead>
+            <tbody id="ledgerTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-logs" class="card hidden">
+        <div class="card-title">
+          <span>📜 ประวัติการทำรายการเงินห้องทั้งหมด</span>
+          <button type="button" class="btn-soft btn-sm" id="clearLogsBtn">ล้างประวัติบันทึก</button>
+        </div>
+        <div id="activityLogsList" style="font-size:0.88rem;"></div>
+      </div>
+
+      <div id="tab-admin" class="hidden">
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="card-title">👑 ตั้งค่าบัญชีและชื่อแอดมิน</h3>
+            <form id="adminAccountForm">
+              <div class="form-group">
+                <label for="adminDisplayNameInput">ชื่อที่แสดงของแอดมิน</label>
+                <input type="text" id="adminDisplayNameInput" placeholder="เช่น หัวหน้าห้อง / แอดมินห้อง2" required />
+              </div>
+              <div class="form-group">
+                <label for="adminUsernameInput">ชื่อผู้ใช้สำหรับล็อกอิน (Username)</label>
+                <input type="text" id="adminUsernameInput" placeholder="admin" required />
+              </div>
+              <div class="form-group">
+                <label for="adminPasswordInput">รหัสผ่านแอดมินใหม่</label>
+                <input type="text" id="adminPasswordInput" placeholder="กรอกรหัสผ่านใหม่" required />
+              </div>
+              <button type="submit" class="btn-pink">💾 บันทึกข้อมูลแอดมิน</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">🛡️ จัดการผู้ช่วยคุมระบบ (เพิ่ม / ลบ)</h3>
+            <p style="margin:0 0 10px; font-size:0.84rem; color:var(--muted);">
+              ผู้ช่วยคุมระบบสามารถเพิ่ม/ลดเงินห้อง กด *2 เก็บเพิ่มเติม และทำรายรับ-รายจ่ายได้ แต่ไม่สามารถแก้รหัสแอดมินหรือตั้งค่าหลักได้
+            </p>
+            <form id="addStaffForm" style="display:grid; grid-template-columns:1fr 1fr 1fr auto; gap:8px; align-items:end; margin-bottom:12px;">
+              <div>
+                <label for="staffNameInput">ชื่อผู้ช่วย</label>
+                <input type="text" id="staffNameInput" placeholder="ชื่อเรียก" required />
+              </div>
+              <div>
+                <label for="staffUserCreate">ชื่อผู้ใช้</label>
+                <input type="text" id="staffUserCreate" placeholder="user" required />
+              </div>
+              <div>
+                <label for="staffPassCreate">รหัสผ่าน</label>
+                <input type="text" id="staffPassCreate" placeholder="pass" required />
+              </div>
+              <button type="submit" class="btn-sky">➕ เพิ่ม</button>
+            </form>
+            <div id="staffListBox"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">🎒 จัดการรายชื่อนักเรียน (เพิ่ม / แก้ไข / ลบ)</h3>
+          <form id="addStudentForm" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:8px; align-items:end; margin-bottom:14px;">
+            <div>
+              <label for="newStuNo">เลขที่</label>
+              <input type="number" id="newStuNo" min="0" step="1" placeholder="เลขที่" required />
+            </div>
+            <div>
+              <label for="newStuCode">รหัสนักเรียน</label>
+              <input type="text" id="newStuCode" placeholder="รหัส 4 หลัก" required />
+            </div>
+            <div>
+              <label for="newStuName">ชื่อ - นามสกุล</label>
+              <input type="text" id="newStuName" placeholder="ชื่อจริง นามสกุล" required />
+            </div>
+            <div>
+              <label for="newStuNick">ชื่อเล่น</label>
+              <input type="text" id="newStuNick" placeholder="ชื่อเล่น" required />
+            </div>
+            <div>
+              <button type="submit" class="btn-primary" style="width:100%;">➕ เพิ่มนักเรียน</button>
+            </div>
+          </form>
+
+          <div class="table-wrap">
+            <table style="min-width:680px;">
+              <thead>
+                <tr>
+                  <th class="center">เลขที่</th>
+                  <th>รหัสนักเรียน</th>
+                  <th>ชื่อ - นามสกุล</th>
+                  <th>ชื่อเล่น</th>
+                  <th class="num">จ่ายแล้ว</th>
+                  <th class="num">ค้างสะสม</th>
+                  <th class="num">เก็บเพิ่ม</th>
+                  <th class="center">จัดการ</th>
+                </tr>
+              </thead>
+              <tbody id="adminStudentsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" style="border-color:var(--rose); background:#FFF9FA;">
+          <h3 class="card-title" style="color:var(--rose);">⚠️ รีเซ็ตระบบ</h3>
+          <p style="margin:0 0 10px; font-size:0.86rem; color:var(--muted);">
+            ล้างข้อมูลเงิน รายรับ-รายจ่าย และประวัติทั้งหมดให้กลับเป็นศูนย์ โดยยังคงรายชื่อนักเรียนปัจจุบันไว้
+          </p>
+          <button type="button" class="btn-rose" id="resetMoneyDataBtn">🗑️ ล้างยอดเงินและประวัติทั้งหมด</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="modalBackdrop" class="modal-backdrop">
+    <div class="modal-box">
+      <h3 id="modalTitle" style="margin:0 0 10px; font-size:1.1rem;"></h3>
+      <div id="modalBody"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-soft" id="modalCancelBtn">ยกเลิก</button>
+        <button type="button" class="btn-primary" id="modalConfirmBtn">ยืนยัน</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+<script>
+(function () {
+  const STORAGE_KEY = "room2_fund_realtime_v1";
+  const CHANNEL_NAME = "room2_fund_realtime_channel_v1";
+
+  const INITIAL_STUDENTS = [
+    { no: 0, code: "0000", name: "ทดลอง ระบบเงินห้อง", nickname: "ระบบ" },
+    { no: 1, code: "7104", name: "นายคณิศร  เพียรดี", nickname: "โพสต์" },
+    { no: 2, code: "7041", name: "นายจิตติพัฒน์  ถินกลั่น", nickname: "พี" },
+    { no: 3, code: "7005", name: "นายชยางกรณ์  ชยางศุ", nickname: "บัตเตอร์" },
+    { no: 4, code: "7006", name: "นายชยานนท์  วิเชียรพงษ์", nickname: "อชิ" },
+    { no: 5, code: "7044", name: "นายณฐภัทร  อินทรักษา", nickname: "ซันซัน" },
+    { no: 6, code: "7112", name: "นายณัฐวุฒิ  เหลืองอนุศาสตร์", nickname: "มิกซ์" },
+    { no: 7, code: "7010", name: "นายทศพล  โชคชัยชำนาญกิจ", nickname: "ฟีนิกส์" },
+    { no: 8, code: "7012", name: "นายธนกฤต  งบสุวรรณ์", nickname: "อิคคิว" },
+    { no: 9, code: "7013", name: "นายธนโชติ  สวนใจ", nickname: "เซฟ" },
+    { no: 10, code: "7144", name: "นายนราวิชญ์  ศรีรุ่งเรือง", nickname: "ภูมิ" },
+    { no: 11, code: "7145", name: "นายนฤเบศ  พูนสวัสดิ์", nickname: "เต็ง" },
+    { no: 12, code: "7114", name: "นายพิชญุตม์  ภูมูล", nickname: "ไทเกอร์" },
+    { no: 13, code: "7933", name: "นายศิวัช  อนันต์", nickname: "ปลื้ม" },
+    { no: 14, code: "7050", name: "นายศุภณัฐ  ทวีสัตย์", nickname: "โปเต้" },
+    { no: 15, code: "7051", name: "นายสิรวิชญ์  สุจริต", nickname: "เต้" },
+    { no: 16, code: "7021", name: "นายสิรวิชญ์  ไพรวัลย์", nickname: "บอส" },
+    { no: 17, code: "7119", name: "นางสาวชัญญา  พลอยงาม", nickname: "มินิ" },
+    { no: 18, code: "7054", name: "นางสาวฐิดาภรณ์  เจิมจั่น", nickname: "ฟ้า" },
+    { no: 19, code: "7087", name: "นางสาวณัฐณิชา  หาผล", nickname: "โบนัส" },
+    { no: 20, code: "7026", name: "นางสาวณิชตา  บูรณพงษ์", nickname: "โบนัส" },
+    { no: 21, code: "7058", name: "นางสาวธนพร  นิเวศวรรณ", nickname: "อองซาน" },
+    { no: 22, code: "7128", name: "นางสาวเบญจรัตน์  อานุรักขวาปี", nickname: "กำไร" },
+    { no: 23, code: "7131", name: "นางสาวพรรณปพร  ก้องเสนาะ", nickname: "ออย" },
+    { no: 24, code: "7094", name: "นางสาวพิชญาภา  ดีหมั่น", nickname: "ออม" },
+    { no: 25, code: "7029", name: "นางสาวพิมพ์ลภัทร  พรพิพัฒน์", nickname: "เยล" },
+    { no: 26, code: "7031", name: "นางสาวภัทรศยา  ฟักแย้ม", nickname: "น้ำพริ้ว" },
+    { no: 27, code: "7097", name: "นางสาววรัญญา  ดีนาน", nickname: "ปังเนย" },
+    { no: 28, code: "7034", name: "นางสาวศิรภัสสร  ศรีสุโพธิ์", nickname: "เนย" },
+    { no: 29, code: "7098", name: "นางสาวศิรภัสสร  หวานเสนาะ", nickname: "เอิร์น" },
+    { no: 30, code: "7163", name: "นางสาวสลินทิพย์  รัตนวิจิตร", nickname: "ข้าว" },
+    { no: 31, code: "7101", name: "นางสาวสุพิชฌาย์  มะลิวัลย์", nickname: "ต้นหอม" },
+    { no: 32, code: "7940", name: "นางสาวอริสา  สมสุขเจริญ", nickname: "แอ๊นท์" },
+    { no: 33, code: "7947", name: "นางสาวอารยา  ตันเส็ง", nickname: "ไอซ์" }
+  ];
+
+  const clientId = "tab_" + Math.random().toString(36).slice(2, 9);
+
+  function createDefaultState() {
+    return {
+      updatedAt: Date.now(),
+      updatedBy: clientId,
+      cycle: {
+        rangeText: "",
+        amountPerPerson: 0
+      },
+      admin: {
+        displayName: "แอดมินห้อง2",
+        username: "admin",
+        password: "" + "12345678"
+      },
+      staffs: [],
+      students: INITIAL_STUDENTS.map(s => ({
+        no: Number(s.no),
+        code: String(s.code).trim(),
+        name: String(s.name).trim(),
+        nickname: String(s.nickname).trim(),
+        paid: 0,
+        extraCarry: 0,
+        extraFees: [],
+        history: []
+      })),
+      ledger: [],
+      logs: []
+    };
+  }
+
+  let state = loadState();
+  let session = null;
+  let activeLoginRole = "student";
+  let activeMainTab = "members";
+  let modalSubmitCallback = null;
+
+  function normalizeState(parsed) {
+    const base = createDefaultState();
+    return {
+      updatedAt: Number(parsed?.updatedAt) || Date.now(),
+      updatedBy: typeof parsed?.updatedBy === "string" ? parsed.updatedBy : clientId,
+      cycle: {
+        rangeText: typeof parsed?.cycle?.rangeText === "string" ? parsed.cycle.rangeText : "",
+        amountPerPerson: Number(parsed?.cycle?.amountPerPerson) || 0
+      },
+      admin: {
+        displayName: parsed?.admin?.displayName || base.admin.displayName,
+        username: parsed?.admin?.username || base.admin.username,
+        password: parsed?.admin?.password || base.admin.password
+      },
+      staffs: Array.isArray(parsed?.staffs) ? parsed.staffs : [],
+      students: Array.isArray(parsed?.students) && parsed.students.length > 0
+        ? parsed.students.map(st => ({
+            no: Number(st.no),
+            code: String(st.code ?? "").trim(),
+            name: String(st.name ?? "").trim(),
+            nickname: String(st.nickname ?? "").trim(),
+            paid: Number(st.paid) || 0,
+            extraCarry: Number(st.extraCarry) || 0,
+            extraFees: Array.isArray(st.extraFees) ? st.extraFees : [],
+            history: Array.isArray(st.history) ? st.history : []
+          }))
+        : base.students,
+      ledger: Array.isArray(parsed?.ledger) ? parsed.ledger : [],
+      logs: Array.isArray(parsed?.logs) ? parsed.logs : []
+    };
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) {
+        const fresh = createDefaultState();
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(fresh));
+        return fresh;
+      }
+      return normalizeState(JSON.parse(raw));
+    } catch (e) {
+      return createDefaultState();
+    }
+  }
+
+  let broadcastChannel = null;
+  try {
+    if ("BroadcastChannel" in window) {
+      broadcastChannel = new BroadcastChannel(CHANNEL_NAME);
+      broadcastChannel.onmessage = (event) => {
+        const incoming = event?.data;
+        if (!incoming || incoming.sender === clientId || !incoming.payload) return;
+        applyRemoteState(normalizeState(incoming.payload));
+      };
+    }
+  } catch (e) {
+    // ignore BroadcastChannel restrictions
+  }
+
+  function publishRealtimeState(nextState = state) {
+    nextState.updatedAt = Date.now();
+    nextState.updatedBy = clientId;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(nextState));
+    } catch (e) {
+      // ignore storage errors
+    }
+    try {
+      if (broadcastChannel) {
+        broadcastChannel.postMessage({ sender: clientId, payload: nextState });
+      }
+    } catch (e) {
+      // ignore postMessage errors
+    }
+    updateLivePill("อัปเดตเรียลไทม์แล้ว");
+  }
+
+  function isInputFocused() {
+    const el = document.activeElement;
+    if (!el) return false;
+    const tag = el.tagName ? el.tagName.toLowerCase() : "";
+    return tag === "input" || tag === "textarea" || tag === "select";
+  }
+
+  function applyRemoteState(remoteState) {
+    if (!remoteState || (remoteState.updatedAt || 0) < (state.updatedAt || 0)) return;
+    state = remoteState;
+    renderHeader();
+    updateLivePill("ซิงก์ข้อมูลสดอัตโนมัติ");
+
+    if (session && session.role === "student") {
+      renderStudentView();
+    } else if (session && (session.role === "admin" || session.role === "staff")) {
+      if (!isInputFocused()) {
+        syncCycleInputs();
+      }
+      renderManagerStats();
+      renderMembersTable();
+      renderLedgerTab();
+      renderLogsTab();
+      if (session.role === "admin" && !isInputFocused()) {
+        renderAdminTab();
+      }
+    }
+  }
+
+  function updateLivePill(label) {
+    const el = document.getElementById("liveSyncText");
+    if (el) {
+      const t = new Date().toLocaleTimeString("th-TH", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+      el.textContent = `${label} • ${t}`;
+    }
+  }
+
+  // Listen across tabs/windows + quick polling fallback so opening always gets fresh data
+  window.addEventListener("storage", (e) => {
+    if (e.key === STORAGE_KEY && e.newValue) {
+      try {
+        applyRemoteState(normalizeState(JSON.parse(e.newValue)));
+      } catch (err) {
+        // ignore parse errors
+      }
+    }
+  });
+
+  setInterval(() => {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const latest = normalizeState(JSON.parse(raw));
+      if ((latest.updatedAt || 0) > (state.updatedAt || 0)) {
+        applyRemoteState(latest);
+      }
+    } catch (e) {
+      // ignore polling errors
+    }
+  }, 1500);
+
+  function nowThai() {
+    return new Date().toLocaleString("th-TH", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+  }
+
+  function fmtMoney(n) {
+    const val = Number(n) || 0;
+    const hasDecimal = Math.abs(val % 1) > 0.0001;
+    return val.toLocaleString("th-TH", {
+      minimumFractionDigits: hasDecimal ? 2 : 0,
+      maximumFractionDigits: 2
+    });
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => {
+      el.classList.remove("show");
+    }, 2200);
+  }
+
+  function getStudentTarget(stu) {
+    return (Number(state.cycle.amountPerPerson) || 0) + (Number(stu.extraCarry) || 0);
+  }
+
+  function getStudentDue(stu) {
+    const target = getStudentTarget(stu);
+    const paid = Number(stu.paid) || 0;
+    return Math.max(0, target - paid);
+  }
+
+  function getStudentExtraTotal(stu) {
+    if (!Array.isArray(stu.extraFees)) return 0;
+    return stu.extraFees.reduce((acc, item) => acc + (Number(item.amount) || 0), 0);
+  }
+
+  function appendStudentLog(stu, message, actor) {
+    stu.history = stu.history || [];
+    stu.history.unshift({
+      id: Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+      text: message,
+      time: nowThai(),
+      by: actor
+    });
+    if (stu.history.length > 60) stu.history.length = 60;
+  }
+
+  function appendSystemLog(message, actor) {
+    state.logs.unshift({
+      id: Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+      text: message,
+      time: nowThai(),
+      by: actor
+    });
+    if (state.logs.length > 200) state.logs.length = 200;
+  }
+
+  function openModal(title, bodyHtml, onConfirm, confirmText = "ยืนยัน") {
+    document.getElementById("modalTitle").textContent = title;
+    document.getElementById("modalBody").innerHTML = bodyHtml;
+    const confirmBtn = document.getElementById("modalConfirmBtn");
+    confirmBtn.textContent = confirmText;
+    modalSubmitCallback = onConfirm;
+    document.getElementById("modalBackdrop").classList.add("show");
+  }
+
+  function closeModal() {
+    document.getElementById("modalBackdrop").classList.remove("show");
+    modalSubmitCallback = null;
+  }
+
+  document.getElementById("modalCancelBtn").addEventListener("click", closeModal);
+  document.getElementById("modalBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "modalBackdrop") closeModal();
+  });
+  document.getElementById("modalConfirmBtn").addEventListener("click", () => {
+    if (typeof modalSubmitCallback === "function") {
+      modalSubmitCallback();
+    }
+  });
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderHeader() {
+    const cycleTextEl = document.getElementById("headerCycleText");
+    if (state.cycle.rangeText || state.cycle.amountPerPerson > 0) {
+      const rangePart = state.cycle.rangeText ? state.cycle.rangeText : "งวดปัจจุบัน";
+      const amtPart = `รวม ${fmtMoney(state.cycle.amountPerPerson)} บาท`;
+      cycleTextEl.textContent = `${rangePart} ${amtPart}`;
+    } else {
+      cycleTextEl.textContent = "งวดปัจจุบัน: ยังไม่ได้ระบุวันที่และยอดงวด";
+    }
+
+    const sessionArea = document.getElementById("headerSessionArea");
+    if (!session) {
+      sessionArea.innerHTML = `<span class="role-chip" style="background:#F1F5F9; color:#334155;">ยังไม่ได้เข้าสู่ระบบ</span>`;
+    } else {
+      sessionArea.innerHTML = `
+        <span class="role-chip">${escapeHtml(session.label)}</span>
+        <button type="button" class="btn-soft btn-sm" id="logoutBtn">ออกจากระบบ</button>
+      `;
+      const logoutBtn = document.getElementById("logoutBtn");
+      if (logoutBtn) logoutBtn.addEventListener("click", logout);
+    }
+  }
+
+  function logout() {
+    session = null;
+    document.getElementById("studentView").classList.add("hidden");
+    document.getElementById("managerView").classList.add("hidden");
+    document.getElementById("loginView").classList.remove("hidden");
+    document.getElementById("loginError").classList.remove("show");
+    renderHeader();
+  }
+
+  document.querySelectorAll(".role-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeLoginRole = btn.dataset.roleTab;
+      document.querySelectorAll(".role-tab").forEach(t => t.classList.toggle("active", t === btn));
+      document.getElementById("loginError").classList.remove("show");
+      document.getElementById("studentLoginForm").classList.toggle("hidden", activeLoginRole !== "student");
+      document.getElementById("staffLoginForm").classList.toggle("hidden", activeLoginRole !== "staff");
+      document.getElementById("adminLoginForm").classList.toggle("hidden", activeLoginRole !== "admin");
+    });
+  });
+
+  function showLoginError(msg) {
+    const err = document.getElementById("loginError");
+    err.textContent = msg;
+    err.classList.add("show");
+  }
+
+  document.getElementById("studentLoginForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    state = loadState();
+    const noRaw = document.getElementById("stuNumberInput").value.trim();
+    const codeRaw = document.getElementById("stuCodeInput").value.trim();
+    const noNum = Number(noRaw);
+
+    if (noRaw === "" || Number.isNaN(noNum) || !Number.isInteger(noNum)) {
+      showLoginError("กรุณากรอกเลขที่นักเรียนให้ถูกต้อง");
+      return;
+    }
+
+    const found = state.students.find(s => Number(s.no) === noNum && String(s.code).trim() === codeRaw);
+    if (!found) {
+      showLoginError("ไม่พบข้อมูลนักเรียน หรือเลขที่กับรหัสนักเรียนไม่ตรงกัน");
+      return;
+    }
+
+    session = {
+      role: "student",
+      studentNo: Number(found.no),
+      label: `🎒 เลขที่ ${found.no} (${found.nickname})`
+    };
+
+    document.getElementById("loginError").classList.remove("show");
+    document.getElementById("loginView").classList.add("hidden");
+    document.getElementById("managerView").classList.add("hidden");
+    document.getElementById("studentView").classList.remove("hidden");
+    renderHeader();
+    renderStudentView();
+  });
+
+  document.getElementById("staffLoginForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    state = loadState();
+    const u = document.getElementById("staffUserInput").value.trim();
+    const p = document.getElementById("staffPassInput").value;
+    const foundStaff = state.staffs.find(st => st.username === u && st.password === p);
+
+    if (!foundStaff) {
+      showLoginError("ชื่อผู้ใช้หรือรหัสผ่านผู้ช่วยคุมระบบไม่ถูกต้อง");
+      return;
+    }
+
+    session = {
+      role: "staff",
+      label: `🛡️ ผู้ช่วยคุมระบบ: ${foundStaff.name}`
+    };
+
+    openManagerWorkspace();
+  });
+
+  document.getElementById("adminLoginForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    state = loadState();
+    const u = document.getElementById("adminUserInput").value.trim();
+    const p = document.getElementById("adminPassInput").value;
+
+    if (u !== state.admin.username || p !== state.admin.password) {
+      showLoginError("ชื่อผู้ใช้หรือรหัสผ่านแอดมินไม่ถูกต้อง");
+      return;
+    }
+
+    session = {
+      role: "admin",
+      label: `👑 แอดมิน: ${state.admin.displayName}`
+    };
+
+    openManagerWorkspace();
+  });
+
+  function openManagerWorkspace() {
+    document.getElementById("loginError").classList.remove("show");
+    document.getElementById("loginView").classList.add("hidden");
+    document.getElementById("studentView").classList.add("hidden");
+    document.getElementById("managerView").classList.remove("hidden");
+
+    const isAdmin = session && session.role === "admin";
+    document.getElementById("adminTabBtn").classList.toggle("hidden", !isAdmin);
+
+    if (!isAdmin && activeMainTab === "admin") {
+      switchMainTab("members");
+    }
+
+    syncCycleInputs();
+    renderHeader();
+    renderManagerAll();
+  }
+
+  document.querySelectorAll(".nav-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      switchMainTab(btn.dataset.mainTab);
+    });
+  });
+
+  function switchMainTab(tabName) {
+    if (tabName === "admin" && (!session || session.role !== "admin")) return;
+    activeMainTab = tabName;
+    document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.mainTab === tabName));
+    document.getElementById("tab-members").classList.toggle("hidden", tabName !== "members");
+    document.getElementById("tab-ledger").classList.toggle("hidden", tabName !== "ledger");
+    document.getElementById("tab-logs").classList.toggle("hidden", tabName !== "logs");
+    document.getElementById("tab-admin").classList.toggle("hidden", tabName !== "admin");
+  }
+
+  function syncCycleInputs() {
+    document.getElementById("cycleRangeInput").value = state.cycle.rangeText || "";
+    document.getElementById("cycleAmountInput").value = state.cycle.amountPerPerson || "";
+  }
+
+  document.getElementById("saveCycleBtn").addEventListener("click", () => {
+    const rangeText = document.getElementById("cycleRangeInput").value.trim();
+    const amt = Number(document.getElementById("cycleAmountInput").value);
+    if (Number.isNaN(amt) || amt < 0) {
+      showToast("กรุณากรอกยอดเงินงวดให้ถูกต้อง");
+      return;
+    }
+    state.cycle.rangeText = rangeText;
+    state.cycle.amountPerPerson = amt;
+    appendSystemLog(`ตั้งค่างวดเป็น "${rangeText || "ไม่ระบุวันที่"}" ยอดคนละ ${fmtMoney(amt)} บาท`, session.label);
+    publishRealtimeState();
+    renderHeader();
+    renderManagerAll();
+    showToast("บันทึกและอัปเดตงวดเรียบร้อย");
+  });
+
+  document.getElementById("newRoundCarryBtn").addEventListener("click", () => {
+    const currentDueSum = state.students.reduce((acc, s) => acc + getStudentDue(s), 0);
+    if (currentDueSum <= 0) {
+      showToast("ไม่มีรายการค้างชำระให้ทบยอด");
+      return;
+    }
+    openModal(
+      "🔁 ทบยอดค้างชำระเข้ายอดสะสม",
+      `<p style="margin:0 0 8px; font-size:0.9rem;">ระบบจะนำยอดค้างชำระของแต่ละคนที่ยังไม่จ่าย มารวมเป็นยอดทบสะสม โดยไม่ลบยอดที่จ่ายไปแล้ว</p>`,
+      () => {
+        state.students.forEach(s => {
+          const due = getStudentDue(s);
+          if (due > 0) {
+            s.extraCarry = (Number(s.extraCarry) || 0) + due;
+            appendStudentLog(s, `ทบยอดค้างสะสมเพิ่ม +${fmtMoney(due)} บาท`, session.label);
+          }
+        });
+        appendSystemLog("ทบยอดค้างชำระของนักเรียนที่ยังไม่จ่ายเข้ายอดสะสม", session.label);
+        publishRealtimeState();
+        closeModal();
+        renderManagerAll();
+        showToast("ทบยอดค้างชำระเรียบร้อย");
+      }
+    );
+  });
+
+  function adjustStudentPaid(studentNo, delta) {
+    const stu = state.students.find(s => Number(s.no) === Number(studentNo));
+    if (!stu) return;
+    const nextPaid = Math.max(0, (Number(stu.paid) || 0) + delta);
+    const actualDiff = nextPaid - (Number(stu.paid) || 0);
+    stu.paid = nextPaid;
+
+    const actionText = delta >= 0
+      ? `เพิ่มยอดจ่ายเงินห้อง +${fmtMoney(Math.abs(delta))} บาท (รวมจ่าย ${fmtMoney(nextPaid)} บาท)`
+      : `ลดยอดจ่ายเงินห้อง ${fmtMoney(actualDiff)} บาท (คงเหลือจ่าย ${fmtMoney(nextPaid)} บาท)`;
+
+    appendStudentLog(stu, actionText, session.label);
+    appendSystemLog(`เลขที่ ${stu.no} (${stu.nickname}): ${actionText}`, session.label);
+    publishRealtimeState();
+    renderManagerAll();
+    showToast(`${stu.nickname}: ${delta >= 0 ? "+" : ""}${fmtMoney(actualDiff)} บาท`);
+  }
+
+  function multiplyStudentDue(studentNo) {
+    const stu = state.students.find(s => Number(s.no) === Number(studentNo));
+    if (!stu) return;
+    const due = getStudentDue(stu);
+    if (due <= 0) {
+      showToast(`${stu.nickname} ไม่มียอดค้างชำระให้คูณ *2`);
+      return;
+    }
+    openModal(
+      `⚡ ทบยอด *2 ให้เลขที่ ${stu.no} (${stu.nickname})`,
+      `<p style="margin:0 0 8px; font-size:0.9rem;">ยอดค้างชำระปัจจุบันคือ <strong>${fmtMoney(due)} บาท</strong><br>เมื่อกด *2 จะบวกยอดทบเพิ่มอีก <strong>${fmtMoney(due)} บาท</strong></p>`,
+      () => {
+        stu.extraCarry = (Number(stu.extraCarry) || 0) + due;
+        appendStudentLog(stu, `กดทบยอด *2 จากยอดค้าง ${fmtMoney(due)} บาท (บวกยอดทบ +${fmtMoney(due)} บาท)`, session.label);
+        appendSystemLog(`ทบยอด *2 ให้เลขที่ ${stu.no} (${stu.nickname}) +${fmtMoney(due)} บาท`, session.label);
+        publishRealtimeState();
+        closeModal();
+        renderManagerAll();
+        showToast(`ทบยอด *2 ให้ ${stu.nickname} เรียบร้อย`);
+      },
+      "ยืนยัน *2"
+    );
+  }
+
+  function openCustomAdjustModal(studentNo) {
+    const stu = state.students.find(s => Number(s.no) === Number(studentNo));
+    if (!stu) return;
+    openModal(
+      `✏️ ปรับยอดจ่ายเงินห้อง: เลขที่ ${stu.no} (${stu.nickname})`,
+      `
+        <p style="margin:0 0 10px; font-size:0.86rem; color:var(--muted);">จ่ายแล้วปัจจุบัน: <strong>${fmtMoney(stu.paid)} บาท</strong> | ค้างชำระ: <strong>${fmtMoney(getStudentDue(stu))} บาท</strong></p>
+        <div class="form-group">
+          <label for="modalDeltaInput">ใส่จำนวนเงินที่ต้องการเพิ่ม (+) หรือลด (-) เช่น 50 หรือ -20</label>
+          <input type="number" id="modalDeltaInput" step="any" placeholder="เช่น 50 หรือ -20" />
+        </div>
+      `,
+      () => {
+        const val = Number(document.getElementById("modalDeltaInput").value);
+        if (Number.isNaN(val) || val === 0) {
+          showToast("กรุณากรอกจำนวนเงินที่ไม่ใช่ 0");
+          return;
+        }
+        closeModal();
+        adjustStudentPaid(stu.no, val);
+      }
+    );
+  }
+
+  function openExtraFeeModal(studentNo) {
+    const stu = state.students.find(s => Number(s.no) === Number(studentNo));
+    if (!stu) return;
+
+    const existingListHtml = Array.isArray(stu.extraFees) && stu.extraFees.length > 0
+      ? `<div style="margin-bottom:10px; padding:8px 10px; background:#F8FAFC; border:1.5px solid var(--border); border-radius:10px; font-size:0.82rem;">
+           <div style="font-weight:700; margin-bottom:4px;">รายการเก็บเพิ่มเดิมของ ${escapeHtml(stu.nickname)}:</div>
+           ${stu.extraFees.map(ef => `<div>• ${escapeHtml(ef.note || "เก็บเพิ่มเติม")} : <strong>+${fmtMoney(ef.amount)} บาท</strong> (${escapeHtml(ef.time)})</div>`).join("")}
+         </div>`
+      : "";
+
+    openModal(
+      `📌 เก็บเพิ่มเติมเฉพาะบุคคล: เลขที่ ${stu.no} (${stu.nickname})`,
+      `
+        ${existingListHtml}
+        <div class="form-group">
+          <label for="extraAmountInput">จำนวนเงินที่เก็บเพิ่ม (บาท)</label>
+          <input type="number" id="extraAmountInput" min="0.01" step="any" placeholder="เช่น 10" />
+        </div>
+        <div class="form-group">
+          <label for="extraNoteInput">หมายเหตุ (พิมพ์เองได้อิสระ เช่น ติด 0, ติด ร, ลืมส่งงาน)</label>
+          <input type="text" id="extraNoteInput" placeholder="เช่น ติด 0 เก็บเพิ่ม 10 บาท" />
+        </div>
+      `,
+      () => {
+        const amt = Number(document.getElementById("extraAmountInput").value);
+        const note = document.getElementById("extraNoteInput").value.trim() || "เก็บเพิ่มเติม";
+        if (Number.isNaN(amt) || amt <= 0) {
+          showToast("กรุณากรอกจำนวนเงินที่เก็บเพิ่มให้มากกว่า 0");
+          return;
+        }
+        stu.extraFees.push({
+          id: Date.now() + "_" + Math.random().toString(36).slice(2, 6),
+          amount: amt,
+          note,
+          time: nowThai(),
+          by: session.label
+        });
+        appendStudentLog(stu, `เก็บเพิ่มเติม +${fmtMoney(amt)} บาท (${note})`, session.label);
+        appendSystemLog(`เก็บเพิ่มเลขที่ ${stu.no} (${stu.nickname}) +${fmtMoney(amt)} บาท — ${note}`, session.label);
+        publishRealtimeState();
+        closeModal();
+        renderManagerAll();
+        showToast(`บันทึกเก็บเพิ่ม ${fmtMoney(amt)} บาทให้ ${stu.nickname}`);
+      }
+    );
+  }
+
+  function renderManagerAll() {
+    renderManagerStats();
+    renderMembersTable();
+    renderLedgerTab();
+    renderLogsTab();
+    if (session && session.role === "admin") {
+      renderAdminTab();
+    }
+  }
+
+  function renderManagerStats() {
+    const cyclePill = document.getElementById("cycleStatusPill");
+    if (state.cycle.rangeText || state.cycle.amountPerPerson > 0) {
+      cyclePill.className = "pill-status pill-paid";
+      cyclePill.textContent = `งวด: ${state.cycle.rangeText || "ไม่ระบุวันที่"} (${fmtMoney(state.cycle.amountPerPerson)} บ./คน)`;
+    } else {
+      cyclePill.className = "pill-status pill-extra";
+      cyclePill.textContent = "ยังไม่ตั้งงวด";
+    }
+
+    const totalCollected = state.students.reduce((acc, s) => acc + (Number(s.paid) || 0), 0);
+    const totalTarget = state.students.reduce((acc, s) => acc + getStudentTarget(s), 0);
+    const totalDue = state.students.reduce((acc, s) => acc + getStudentDue(s), 0);
+    const unpaidPeople = state.students.filter(s => getStudentDue(s) > 0).length;
+    const totalExtra = state.students.reduce((acc, s) => acc + getStudentExtraTotal(s), 0);
+
+    const inc = state.ledger.filter(x => x.type === "income").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const exp = state.ledger.filter(x => x.type === "expense").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const net = inc - exp;
+
+    document.getElementById("sumRoomCollected").textContent = `${fmtMoney(totalCollected)} บาท`;
+    document.getElementById("sumRoomTargetAll").textContent = `เป้าหมายรวมทั้งห้อง ${fmtMoney(totalTarget)} บาท`;
+    document.getElementById("sumRoomDueAll").textContent = `${fmtMoney(totalDue)} บาท`;
+    document.getElementById("sumUnpaidCount").textContent = `ค้างชำระ ${unpaidPeople} คน`;
+    document.getElementById("sumExtraAll").textContent = `${fmtMoney(totalExtra)} บาท`;
+    document.getElementById("sumLedgerNet").textContent = `${net >= 0 ? "" : "-"}${fmtMoney(Math.abs(net))} บาท`;
+    document.getElementById("sumLedgerDetail").textContent = `รับ ${fmtMoney(inc)} | จ่าย ${fmtMoney(exp)}`;
+  }
+
+  function renderMembersTable() {
+    const q = (document.getElementById("searchMemberInput").value || "").trim().toLowerCase();
+    const filterVal = document.getElementById("filterMemberSelect").value;
+
+    const filtered = state.students.filter(s => {
+      const due = getStudentDue(s);
+      const extra = getStudentExtraTotal(s);
+      const matchesSearch =
+        !q ||
+        String(s.no).toLowerCase().includes(q) ||
+        String(s.code).toLowerCase().includes(q) ||
+        String(s.name).toLowerCase().includes(q) ||
+        String(s.nickname).toLowerCase().includes(q);
+
+      if (!matchesSearch) return false;
+      if (filterVal === "unpaid") return due > 0;
+      if (filterVal === "paid") return due <= 0 && getStudentTarget(s) > 0;
+      if (filterVal === "extra") return extra > 0;
+      return true;
+    });
+
+    document.getElementById("memberCountLabel").textContent = `แสดง ${filtered.length} / ${state.students.length} คน`;
+
+    const tbody = document.getElementById("membersTableBody");
+    if (filtered.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="10" class="center" style="padding:20px; color:var(--muted);">ไม่พบรายชื่อนักเรียนที่ค้นหา</td></tr>`;
+      return;
+    }
+
+    const quickAmounts = [10, 20, 30, 40, 50, 100];
+
+    tbody.innerHTML = filtered.map(s => {
+      const target = getStudentTarget(s);
+      const paid = Number(s.paid) || 0;
+      const due = getStudentDue(s);
+      const extra = getStudentExtraTotal(s);
+
+      const notesHtml = Array.isArray(s.extraFees) && s.extraFees.length > 0
+        ? `<div style="margin-top:3px;">${s.extraFees.map(ef => `<span class="note-chip">${escapeHtml(ef.note || "เก็บเพิ่ม")} ${fmtMoney(ef.amount)}บ.</span>`).join("")}</div>`
+        : "";
+
+      const quickButtonsHtml = quickAmounts.map(amt =>
+        `<button type="button" class="btn-xs btn-primary q-add-btn" data-no="${s.no}" data-amt="${amt}">+${amt}</button>`
+      ).join("") + `
+        <button type="button" class="btn-xs btn-soft q-sub-btn" data-no="${s.no}" data-amt="-10">-10</button>
+        <button type="button" class="btn-xs btn-soft q-custom-btn" data-no="${s.no}">+/- เอง</button>
+      `;
+
+      return `
+        <tr>
+          <td class="center"><strong>${s.no}</strong></td>
+          <td>${escapeHtml(s.code)}</td>
+          <td>${escapeHtml(s.name)}</td>
+          <td><strong>${escapeHtml(s.nickname)}</strong></td>
+          <td class="num">${fmtMoney(target)}</td>
+          <td class="num" style="color:var(--mint-dark);">${fmtMoney(paid)}</td>
+          <td class="num" style="color:${due > 0 ? "var(--rose)" : "var(--muted)"};">${fmtMoney(due)}</td>
+          <td class="num" style="color:var(--violet);">${fmtMoney(extra)}${notesHtml}</td>
+          <td><div class="quick-btns">${quickButtonsHtml}</div></td>
+          <td class="center">
+            <div class="quick-btns" style="justify-content:center;">
+              <button type="button" class="btn-xs btn-amber mult-btn" data-no="${s.no}" title="ทบยอดค้าง *2">*2</button>
+              <button type="button" class="btn-xs btn-violet extra-btn" data-no="${s.no}" title="เก็บเพิ่มพร้อมหมายเหตุ">+เก็บเพิ่ม</button>
+            </div>
+          </td>
+        </tr>
+      `;
+    }).join("");
+
+    tbody.querySelectorAll(".q-add-btn").forEach(b => {
+      b.addEventListener("click", () => adjustStudentPaid(Number(b.dataset.no), Number(b.dataset.amt)));
+    });
+    tbody.querySelectorAll(".q-sub-btn").forEach(b => {
+      b.addEventListener("click", () => adjustStudentPaid(Number(b.dataset.no), Number(b.dataset.amt)));
+    });
+    tbody.querySelectorAll(".q-custom-btn").forEach(b => {
+      b.addEventListener("click", () => openCustomAdjustModal(Number(b.dataset.no)));
+    });
+    tbody.querySelectorAll(".mult-btn").forEach(b => {
+      b.addEventListener("click", () => multiplyStudentDue(Number(b.dataset.no)));
+    });
+    tbody.querySelectorAll(".extra-btn").forEach(b => {
+      b.addEventListener("click", () => openExtraFeeModal(Number(b.dataset.no)));
+    });
+  }
+
+  document.getElementById("searchMemberInput").addEventListener("input", renderMembersTable);
+  document.getElementById("filterMemberSelect").addEventListener("change", renderMembersTable);
+
+  document.getElementById("ledgerForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const type = document.getElementById("ledgerType").value;
+    const title = document.getElementById("ledgerTitle").value.trim();
+    const amount = Number(document.getElementById("ledgerAmount").value);
+
+    if (!title || Number.isNaN(amount) || amount <= 0) {
+      showToast("กรุณากรอกรายละเอียดและจำนวนเงินให้ถูกต้อง");
+      return;
+    }
+
+    state.ledger.unshift({
+      id: Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+      type,
+      title,
+      amount,
+      time: nowThai(),
+      by: session.label
+    });
+
+    appendSystemLog(`${type === "income" ? "บันทึกรายรับ" : "บันทึกรายจ่าย"} "${title}" ${fmtMoney(amount)} บาท`, session.label);
+    document.getElementById("ledgerTitle").value = "";
+    document.getElementById("ledgerAmount").value = "";
+    publishRealtimeState();
+    renderManagerAll();
+    showToast("บันทึกรายการเรียบร้อย");
+  });
+
+  function renderLedgerTab() {
+    const inc = state.ledger.filter(x => x.type === "income").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const exp = state.ledger.filter(x => x.type === "expense").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const bal = inc - exp;
+
+    document.getElementById("ledgerTotalIncome").textContent = `${fmtMoney(inc)} บาท`;
+    document.getElementById("ledgerTotalExpense").textContent = `${fmtMoney(exp)} บาท`;
+    document.getElementById("ledgerBalance").textContent = `${bal >= 0 ? "" : "-"}${fmtMoney(Math.abs(bal))} บาท`;
+
+    const tbody = document.getElementById("ledgerTableBody");
+    if (state.ledger.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="6" class="center" style="padding:18px; color:var(--muted);">ยังไม่มีรายการรายรับ - รายจ่าย</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = state.ledger.map(item => `
+      <tr>
+        <td style="white-space:nowrap;">${escapeHtml(item.time)}</td>
+        <td>
+          <span class="pill-status ${item.type === "income" ? "pill-paid" : "pill-due"}">
+            ${item.type === "income" ? "รายรับ" : "รายจ่าย"}
+          </span>
+        </td>
+        <td><strong>${escapeHtml(item.title)}</strong></td>
+        <td class="num" style="color:${item.type === "income" ? "var(--mint-dark)" : "var(--rose)"};">
+          ${item.type === "income" ? "+" : "-"}${fmtMoney(item.amount)}
+        </td>
+        <td>${escapeHtml(item.by)}</td>
+        <td class="center">
+          <button type="button" class="btn-xs btn-rose del-ledger-btn" data-id="${item.id}">ลบ</button>
+        </td>
+      </tr>
+    `).join("");
+
+    tbody.querySelectorAll(".del-ledger-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.id;
+        state.ledger = state.ledger.filter(x => x.id !== id);
+        appendSystemLog("ลบรายการในบัญชีรายรับ - รายจ่าย", session.label);
+        publishRealtimeState();
+        renderManagerAll();
+        showToast("ลบรายการเรียบร้อย");
+      });
+    });
+  }
+
+  function renderLogsTab() {
+    const box = document.getElementById("activityLogsList");
+    if (state.logs.length === 0) {
+      box.innerHTML = `<div style="color:var(--muted); padding:10px 0;">ยังไม่มีประวัติการทำรายการ</div>`;
+      return;
+    }
+    box.innerHTML = state.logs.map(l => `
+      <div style="padding:8px 0; border-bottom:1px solid #EDF2F7; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+        <div>
+          <strong>${escapeHtml(l.text)}</strong>
+          <div style="font-size:0.78rem; color:var(--muted);">โดย ${escapeHtml(l.by)}</div>
+        </div>
+        <div style="font-size:0.78rem; color:var(--muted);">${escapeHtml(l.time)}</div>
+      </div>
+    `).join("");
+  }
+
+  document.getElementById("clearLogsBtn").addEventListener("click", () => {
+    if (!session) return;
+    state.logs = [];
+    publishRealtimeState();
+    renderLogsTab();
+    showToast("ล้างประวัติบันทึกเรียบร้อย");
+  });
+
+  function renderAdminTab() {
+    document.getElementById("adminDisplayNameInput").value = state.admin.displayName || "";
+    document.getElementById("adminUsernameInput").value = state.admin.username || "";
+    document.getElementById("adminPasswordInput").value = state.admin.password || "";
+
+    const staffBox = document.getElementById("staffListBox");
+    if (state.staffs.length === 0) {
+      staffBox.innerHTML = `<div style="font-size:0.84rem; color:var(--muted); padding:6px 0;">ยังไม่มีผู้ช่วยคุมระบบ</div>`;
+    } else {
+      staffBox.innerHTML = state.staffs.map((st, idx) => `
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:7px 10px; border:1.5px solid var(--border); border-radius:10px; margin-bottom:6px; background:#F8FAFC; font-size:0.85rem;">
+          <div>
+            <strong>${escapeHtml(st.name)}</strong>
+            <span style="color:var(--muted);">(@${escapeHtml(st.username)})</span>
+          </div>
+          <button type="button" class="btn-xs btn-rose del-staff-btn" data-idx="${idx}">ลบ</button>
+        </div>
+      `).join("");
+
+      staffBox.querySelectorAll(".del-staff-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const i = Number(btn.dataset.idx);
+          const removed = state.staffs[i];
+          state.staffs.splice(i, 1);
+          if (removed) appendSystemLog(`ลบผู้ช่วยคุมระบบ "${removed.name}"`, session.label);
+          publishRealtimeState();
+          renderAdminTab();
+          showToast("ลบผู้ช่วยคุมระบบแล้ว");
+        });
+      });
+    }
+
+    const stuBody = document.getElementById("adminStudentsTableBody");
+    const sorted = [...state.students].sort((a, b) => Number(a.no) - Number(b.no));
+    stuBody.innerHTML = sorted.map(s => `
+      <tr>
+        <td class="center"><strong>${s.no}</strong></td>
+        <td>${escapeHtml(s.code)}</td>
+        <td>${escapeHtml(s.name)}</td>
+        <td>${escapeHtml(s.nickname)}</td>
+        <td class="num">${fmtMoney(s.paid)}</td>
+        <td class="num">${fmtMoney(s.extraCarry)}</td>
+        <td class="num">${fmtMoney(getStudentExtraTotal(s))}</td>
+        <td class="center">
+          <button type="button" class="btn-xs btn-soft edit-stu-btn" data-no="${s.no}">แก้ไข</button>
+          <button type="button" class="btn-xs btn-rose del-stu-btn" data-no="${s.no}">ลบ</button>
+        </td>
+      </tr>
+    `).join("");
+
+    stuBody.querySelectorAll(".edit-stu-btn").forEach(btn => {
+      btn.addEventListener("click", () => openEditStudentModal(Number(btn.dataset.no)));
+    });
+    stuBody.querySelectorAll(".del-stu-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const no = Number(btn.dataset.no);
+        const targetStu = state.students.find(x => Number(x.no) === no);
+        if (!targetStu) return;
+        openModal(
+          `ลบนักเรียนเลขที่ ${targetStu.no}`,
+          `<p style="margin:0; font-size:0.9rem;">ยืนยันการลบ <strong>${escapeHtml(targetStu.name)} (${escapeHtml(targetStu.nickname)})</strong> ออกจากรายชื่อหรือไม่?</p>`,
+          () => {
+            state.students = state.students.filter(x => Number(x.no) !== no);
+            appendSystemLog(`ลบรายชื่อนักเรียนเลขที่ ${targetStu.no} (${targetStu.nickname})`, session.label);
+            publishRealtimeState();
+            closeModal();
+            renderManagerAll();
+            showToast("ลบรายชื่อนักเรียนแล้ว");
+          },
+          "ยืนยันลบ"
+        );
+      });
+    });
+  }
+
+  document.getElementById("adminAccountForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const displayName = document.getElementById("adminDisplayNameInput").value.trim();
+    const username = document.getElementById("adminUsernameInput").value.trim();
+    const password = document.getElementById("adminPasswordInput").value;
+
+    if (!displayName || !username || !password) {
+      showToast("กรุณากรอกข้อมูลแอดมินให้ครบ");
+      return;
+    }
+
+    state.admin.displayName = displayName;
+    state.admin.username = username;
+    state.admin.password = password;
+    session.label = `👑 แอดมิน: ${displayName}`;
+    appendSystemLog(`อัปเดตชื่อและข้อมูลบัญชีแอดมินเป็น "${displayName}"`, session.label);
+    publishRealtimeState();
+    renderHeader();
+    showToast("บันทึกข้อมูลแอดมินเรียบร้อย");
+  });
+
+  document.getElementById("addStaffForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = document.getElementById("staffNameInput").value.trim();
+    const username = document.getElementById("staffUserCreate").value.trim();
+    const password = document.getElementById("staffPassCreate").value;
+
+    if (!name || !username || !password) return;
+    if (state.staffs.some(st => st.username === username) || username === state.admin.username) {
+      showToast("ชื่อผู้ใช้นี้มีอยู่แล้ว");
+      return;
+    }
+
+    state.staffs.push({ name, username, password });
+    document.getElementById("staffNameInput").value = "";
+    document.getElementById("staffUserCreate").value = "";
+    document.getElementById("staffPassCreate").value = "";
+    appendSystemLog(`เพิ่มผู้ช่วยคุมระบบ "${name}" (@${username})`, session.label);
+    publishRealtimeState();
+    renderAdminTab();
+    showToast("เพิ่มผู้ช่วยคุมระบบเรียบร้อย");
+  });
+
+  document.getElementById("addStudentForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const no = Number(document.getElementById("newStuNo").value);
+    const code = document.getElementById("newStuCode").value.trim();
+    const name = document.getElementById("newStuName").value.trim();
+    const nickname = document.getElementById("newStuNick").value.trim();
+
+    if (Number.isNaN(no) || !Number.isInteger(no) || no < 0 || !code || !name || !nickname) {
+      showToast("กรุณากรอกข้อมูลนักเรียนให้ถูกต้อง");
+      return;
+    }
+    if (state.students.some(s => Number(s.no) === no)) {
+      showToast(`มีนักเรียนเลขที่ ${no} อยู่แล้ว`);
+      return;
+    }
+
+    state.students.push({
+      no,
+      code,
+      name,
+      nickname,
+      paid: 0,
+      extraCarry: 0,
+      extraFees: [],
+      history: []
+    });
+    state.students.sort((a, b) => Number(a.no) - Number(b.no));
+
+    document.getElementById("newStuNo").value = "";
+    document.getElementById("newStuCode").value = "";
+    document.getElementById("newStuName").value = "";
+    document.getElementById("newStuNick").value = "";
+
+    appendSystemLog(`เพิ่มนักเรียนเลขที่ ${no} (${nickname})`, session.label);
+    publishRealtimeState();
+    renderManagerAll();
+    showToast("เพิ่มนักเรียนเรียบร้อย");
+  });
+
+  function openEditStudentModal(no) {
+    const stu = state.students.find(s => Number(s.no) === Number(no));
+    if (!stu) return;
+
+    openModal(
+      `แก้ไขข้อมูลนักเรียนเลขที่ ${stu.no}`,
+      `
+        <div class="form-group">
+          <label for="editStuNo">เลขที่</label>
+          <input type="number" id="editStuNo" min="0" step="1" value="${stu.no}" />
+        </div>
+        <div class="form-group">
+          <label for="editStuCode">รหัสนักเรียน</label>
+          <input type="text" id="editStuCode" value="${escapeHtml(stu.code)}" />
+        </div>
+        <div class="form-group">
+          <label for="editStuName">ชื่อ - นามสกุล</label>
+          <input type="text" id="editStuName" value="${escapeHtml(stu.name)}" />
+        </div>
+        <div class="form-group">
+          <label for="editStuNick">ชื่อเล่น</label>
+          <input type="text" id="editStuNick" value="${escapeHtml(stu.nickname)}" />
+        </div>
+      `,
+      () => {
+        const nextNo = Number(document.getElementById("editStuNo").value);
+        const nextCode = document.getElementById("editStuCode").value.trim();
+        const nextName = document.getElementById("editStuName").value.trim();
+        const nextNick = document.getElementById("editStuNick").value.trim();
+
+        if (Number.isNaN(nextNo) || !Number.isInteger(nextNo) || nextNo < 0 || !nextCode || !nextName || !nextNick) {
+          showToast("กรุณากรอกข้อมูลให้ครบถ้วน");
+          return;
+        }
+        if (nextNo !== stu.no && state.students.some(x => Number(x.no) === nextNo)) {
+          showToast(`เลขที่ ${nextNo} ถูกใช้งานแล้ว`);
+          return;
+        }
+
+        stu.no = nextNo;
+        stu.code = nextCode;
+        stu.name = nextName;
+        stu.nickname = nextNick;
+        state.students.sort((a, b) => Number(a.no) - Number(b.no));
+
+        appendSystemLog(`แก้ไขข้อมูลนักเรียนเลขที่ ${stu.no} (${stu.nickname})`, session.label);
+        publishRealtimeState();
+        closeModal();
+        renderManagerAll();
+        showToast("อัปเดตข้อมูลนักเรียนแล้ว");
+      }
+    );
+  }
+
+  document.getElementById("resetMoneyDataBtn").addEventListener("click", () => {
+    openModal(
+      "⚠️ ยืนยันการล้างยอดเงินและประวัติทั้งหมด",
+      `<p style="margin:0; font-size:0.9rem;">ยอดจ่าย ยอดทบ รายการเก็บเพิ่ม รายรับ-รายจ่าย และประวัติทั้งหมดจะถูกล้างเป็น 0</p>`,
+      () => {
+        state.cycle = { rangeText: "", amountPerPerson: 0 };
+        state.students.forEach(s => {
+          s.paid = 0;
+          s.extraCarry = 0;
+          s.extraFees = [];
+          s.history = [];
+        });
+        state.ledger = [];
+        state.logs = [];
+        publishRealtimeState();
+        closeModal();
+        syncCycleInputs();
+        renderHeader();
+        renderManagerAll();
+        showToast("ล้างยอดเงินและประวัติทั้งหมดเรียบร้อย");
+      },
+      "ยืนยันล้างข้อมูล"
+    );
+  });
+
+  function renderStudentView() {
+    if (!session || session.role !== "student") return;
+    const stu = state.students.find(s => Number(s.no) === Number(session.studentNo));
+    if (!stu) return;
+
+    const target = getStudentTarget(stu);
+    const paid = Number(stu.paid) || 0;
+    const due = getStudentDue(stu);
+    const extraTotal = getStudentExtraTotal(stu);
+    const pct = target > 0 ? Math.min(100, Math.round((paid / target) * 100)) : (paid > 0 ? 100 : 0);
+
+    document.getElementById("stuProfileName").textContent = `${stu.name} (${stu.nickname})`;
+    document.getElementById("stuProfileMeta").textContent = `เลขที่ ${stu.no} • รหัสนักเรียน ${stu.code}`;
+
+    const badge = document.getElementById("stuStatusBadge");
+    if (due <= 0 && target > 0) {
+      badge.className = "pill-status pill-paid";
+      badge.textContent = "จ่ายครบแล้ว ✨";
+    } else if (due > 0) {
+      badge.className = "pill-status pill-due";
+      badge.textContent = `ค้างชำระ ${fmtMoney(due)} บาท`;
+    } else {
+      badge.className = "pill-status pill-extra";
+      badge.textContent = "รอรอบเก็บเงิน";
+    }
+
+    document.getElementById("stuTargetAmount").textContent = `${fmtMoney(target)} บาท`;
+    document.getElementById("stuCycleDetail").textContent = state.cycle.rangeText
+      ? `${state.cycle.rangeText} (งวด ${fmtMoney(state.cycle.amountPerPerson)} บ.)`
+      : "งวดปัจจุบัน";
+
+    document.getElementById("stuPaidAmount").textContent = `${fmtMoney(paid)} บาท`;
+    document.getElementById("stuProgressText").textContent = `ความคืบหน้า ${pct}%`;
+    document.getElementById("stuDueAmount").textContent = `${fmtMoney(due)} บาท`;
+    document.getElementById("stuCarryInfo").textContent = stu.extraCarry > 0
+      ? `มียอดทบสะสม/คูณเพิ่ม ${fmtMoney(stu.extraCarry)} บาท`
+      : "ไม่มียอดทบสะสม";
+
+    document.getElementById("stuExtraAmount").textContent = `${fmtMoney(extraTotal)} บาท`;
+    if (Array.isArray(stu.extraFees) && stu.extraFees.length > 0) {
+      document.getElementById("stuExtraNotesText").innerHTML = stu.extraFees
+        .map(ef => `<span class="note-chip">${escapeHtml(ef.note || "เก็บเพิ่ม")} ${fmtMoney(ef.amount)}บ.</span>`)
+        .join(" ");
+    } else {
+      document.getElementById("stuExtraNotesText").textContent = "ไม่มีรายการเก็บเพิ่ม";
+    }
+
+    document.getElementById("stuProgressBar").style.width = `${pct}%`;
+
+    const histEl = document.getElementById("stuHistoryList");
+    if (!Array.isArray(stu.history) || stu.history.length === 0) {
+      histEl.innerHTML = `<div style="color:var(--muted);">ยังไม่มีประวัติการทำรายการของตนเอง</div>`;
+    } else {
+      histEl.innerHTML = stu.history.map(h => `
+        <div style="padding:8px 0; border-bottom:1px solid #EDF2F7; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+          <div>${escapeHtml(h.text)}</div>
+          <div style="font-size:0.78rem; color:var(--muted);">${escapeHtml(h.time)}</div>
+        </div>
+      `).join("");
+    }
+
+    const inc = state.ledger.filter(x => x.type === "income").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const exp = state.ledger.filter(x => x.type === "expense").reduce((a, b) => a + (Number(b.amount) || 0), 0);
+    const bal = inc - exp;
+
+    document.getElementById("stuLedgerSummary").innerHTML = `
+      <div class="stat-box" style="padding:10px;">
+        <div class="stat-label">รายรับอื่น</div>
+        <div class="stat-value" style="font-size:1.1rem; color:var(--mint-dark);">${fmtMoney(inc)}</div>
+      </div>
+      <div class="stat-box" style="padding:10px;">
+        <div class="stat-label">รายจ่าย</div>
+        <div class="stat-value" style="font-size:1.1rem; color:var(--rose);">${fmtMoney(exp)}</div>
+      </div>
+      <div class="stat-box" style="padding:10px;">
+        <div class="stat-label">คงเหลือ</div>
+        <div class="stat-value" style="font-size:1.1rem; color:var(--sky);">${bal >= 0 ? "" : "-"}${fmtMoney(Math.abs(bal))}</div>
+      </div>
+    `;
+
+    const ledListEl = document.getElementById("stuLedgerList");
+    if (state.ledger.length === 0) {
+      ledListEl.innerHTML = `<div style="color:var(--muted);">ยังไม่มีรายการรายรับ - รายจ่าย</div>`;
+    } else {
+      ledListEl.innerHTML = state.ledger.slice(0, 20).map(item => `
+        <div style="padding:7px 0; border-bottom:1px solid #EDF2F7; display:flex; justify-content:space-between; gap:10px;">
+          <div>
+            <strong>${escapeHtml(item.title)}</strong>
+            <span style="font-size:0.78rem; color:var(--muted);">(${escapeHtml(item.time)})</span>
+          </div>
+          <div style="font-weight:700; color:${item.type === "income" ? "var(--mint-dark)" : "var(--rose)"};">
+            ${item.type === "income" ? "+" : "-"}${fmtMoney(item.amount)} บ.
+          </div>
+        </div>
+      `).join("");
+    }
+  }
+
+  // Always pull latest state on open/visibility focus
+  window.addEventListener("focus", () => {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) applyRemoteState(normalizeState(JSON.parse(raw)));
+    } catch (e) {
+      // ignore errors
+    }
+  });
+
+  renderHeader();
+  updateLivePill("พร้อมใช้งานเรียลไทม์");
+})();
+</script>
+</body>
+</html>
